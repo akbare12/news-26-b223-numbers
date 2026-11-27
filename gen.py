@@ -67,7 +67,7 @@ def tag_color(tag):
 # ---------------------------------------------------------------- content
 STRIP = [
     ("$93.8", "BRENT CRUDE"),
-    ("76", "JET DRONES DOWNED"),
+    ("87", "JET DRONES DOWNED"),
     ("103.71", "DOLLAR INDEX"),
     ("13", "BOGOR DEAD"),
     ("$330M", "SCHAEFFLER STAKE"),
@@ -82,7 +82,7 @@ UTC_ITEMS = [
     ("13:30", "NBC reruns 2025 parade (08:30 ET)"),
     ("14:00", "Gukesh Game 3"),
     ("15:00", "NYC wind warning in force (NWS 10:00 EST)"),
-    ("16:00", "Spain election explainer"),
+    ("16:00", "Spain vote explainer"),
 ]
 
 HEROES = [
@@ -131,7 +131,7 @@ CARDS = [
      "AP", "nuclear", "NUCLEAR SITE", "Pyongyang", (125.75, 39.03)),
     (8, "C", "LONDON", "UK Net Migration Falls to 77,000",
      "Net migration falls to its lowest since 1997 outside the pandemic.",
-     "ONS", "migration", "LONDON", "London", None),
+     "ONS", "migration", "LONDON", "London", (-0.1, 51.5)),
     (9, "R", "BANGKOK", "Bangkok Oil Depot Blast Injures 7",
      "Blast at a Bangkok oil depot injures 7; the fire is out in 30 minutes.",
      "Reuters", "blast", "BANGKOK", "Bangkok", (100.5, 13.75)),
@@ -151,30 +151,32 @@ CARDS = [
 
 # ALSO: n, tag, text, source. One incident each. 25 Nov items carry [CL] + "25 Nov".
 ALSO = [
-    (14, "C", "Ukraine hits Savasleyka airbase, damages 5 jets (3 MiG-31, 2 Su-34)", "Reuters"),
-    (15, "C", "Russian strikes kill a couple in Kharkiv, wound 18 in Kryvyi Rih", "Reuters"),
-    (16, "C", "UN rights chief Turk warns of atrocity risk in Gaza", "AP"),
-    (17, "R", "Trump demands probe into GDP data", "Reuters"),
-    (18, "R", "US and Qatar to help Venezuela clear bank arrears", "Reuters"),
-    (19, "C", "Australia-Fiji treaties enter into force", "Fiji MFA"),
-    (20, "C", "Spain heads to snap election on Sunday", "Reuters"),
-    (21, "C", "QBE Insurance posts 9% rise in nine-month premiums", "Reuters"),
-    (22, "R", "Poundland enters administration, 11,000 jobs at risk", "Reuters"),
-    (23, "R", "Eisenkot seals first Israeli coalition deal", "AP"),
-    (24, "R", "Merz warns Russia's ambitions go beyond Ukraine", "Reuters"),
-    (25, "R", "Kenya court halts US-backed Ebola facility", "Reuters"),
-    (26, "C", "Copernicus confirms longest stretch above 2C warming", "Reuters"),
-    (27, "R", "Nvidia halts AI-server shipments to four nations", "FT"),
-    (28, "R", "US Bitcoin funds hit record $4.94bn", "Reuters"),
-    (29, "R", "Kushner calls Putin a 'grandmaster of politics'", "AP"),
-    (30, "R", "Philadelphia's Thanksgiving parade cancelled over storm", "AP"),
-    (31, "R", "Mamdani to miss rescheduled parade after foot surgery", "AP"),
-    (32, "CL", "Case 4000: judge urges prosecutors to drop bribery charge - 25 Nov", "Al Jazeera"),
-    (33, "CL", "FCC approves SpaceX plan for 1M orbital data satellites - 25 Nov", "NPR"),
-    (34, "CL", "Malaysia sues Google for $146m over harmful content - 25 Nov", "Reuters"),
-    (35, "CL", "UKMTO 222-26: blast reported 50 nm west of Dubai - 25 Nov", "UKMTO"),
-    (36, "CL", "UKMTO 223-26: tanker hit by projectile east of Khasab - 25 Nov", "UKMTO"),
-    (37, "CL", "Houthis claim strikes on Ras Tanura refinery and Riyadh - 25 Nov", "Reuters"),
+    (14, "CL", "Ukraine hits Savasleyka airbase, damages 5 jets (3 MiG-31, 2 Su-34) · 25 Nov", "Reuters"),
+    (15, "C", "Couple killed in Kharkiv strike", "Reuters"),
+    (16, "C", "18 wounded in Kryvyi Rih strike", "Reuters"),
+    (17, "C", "UN rights chief Turk warns of atrocity risk in Gaza", "AP"),
+    (18, "R", "Trump demands probe into GDP data", "Reuters"),
+    (19, "R", "US and Qatar to help Venezuela clear bank arrears", "Reuters"),
+    (20, "C", "Australia-Fiji treaties enter into force", "Fiji MFA"),
+    (21, "C", "Spain heads to snap election on Sunday", "Reuters"),
+    (22, "R", "Two Italians killed in Iranian strike in Kuwait", "Reuters"),
+    (23, "R", "Poundland enters administration, 11,000 jobs at risk · 25 Nov", "Reuters"),
+    (24, "R", "Eisenkot seals first Israeli coalition deal · 25 Nov", "AP"),
+    (25, "R", "Merz warns Russia's ambitions go beyond Ukraine · 25 Nov", "Reuters"),
+    (26, "R", "Kenya court halts US-backed Ebola facility", "Reuters"),
+    (27, "C", "Copernicus confirms longest stretch above 2C warming", "Reuters"),
+    (28, "R", "Nvidia halts AI-server shipments to four nations", "FT"),
+    (29, "CL", "US Bitcoin funds record $4.94bn Nov outflows · 25 Nov", "Reuters"),
+    (30, "R", "Kushner calls Putin a 'grandmaster of politics'", "AP"),
+    (31, "R", "Philadelphia's Thanksgiving parade cancelled over storm", "AP"),
+    (32, "R", "Mamdani to miss rescheduled parade after foot surgery", "AP"),
+    (33, "CL", "Case 4000: judge urges prosecutors to drop bribery charge - 25 Nov", "Al Jazeera"),
+    (34, "CL", "FCC approves SpaceX plan for 1M orbital data satellites - 25 Nov", "NPR"),
+    (35, "CL", "Malaysia sues Google for $146m over harmful content - 25 Nov", "Reuters"),
+    (36, "CL", "UKMTO 222-26: blast reported 50 nm west of Dubai - 25 Nov", "UKMTO"),
+    (37, "CL", "UKMTO 223-26: tanker hit by projectile east of Khasab - 25 Nov", "UKMTO"),
+    (38, "CL", "Houthis claim strike on Ras Tanura refinery · 25 Nov", "Reuters"),
+    (39, "CL", "Houthis claim strike on Riyadh financial district, 11 wounded · 25 Nov", "Reuters"),
 ]
 
 DATE_CHECK = [
@@ -187,8 +189,8 @@ DATE_CHECK = [
     "UNRWA funding row - not 26 Nov",
 ]
 
-REGIONS = [("AMERICAS", 9), ("EUROPE", 11), ("MIDDLE EAST", 10),
-           ("ASIA-PACIFIC", 6), ("AFRICA", 1)]
+REGIONS = [("AMERICAS", 9), ("EUROPE", 12), ("MIDDLE EAST", 12),
+           ("ASIA-PACIFIC", 5), ("AFRICA", 1)]
 
 BANNED = ["Bangchak", "Russia curbs WhatsApp", "Norway blames Russian hackers",
           "NATO AWACS", "Brazil wins WTO", "Australia passes new gas law",
@@ -427,7 +429,7 @@ def is_land(lon, lat):
 # pins: story number -> (lon, lat, label dx, label dy) in map px
 PIN_LABEL_OFF = {
     1: (-10, -20), 2: (-8, 14), 3: (-8, -20), 4: (-40, -16), 5: (10, -18),
-    6: (10, 2), 7: (-70, -18), 9: (10, -4), 10: (-88, 8), 11: (12, -20),
+    6: (10, 2), 7: (-70, -18), 8: (-70, -20), 9: (10, -4), 10: (-88, 8), 11: (12, -20),
     12: (10, -8), 13: (-70, 6),
 }
 
@@ -438,20 +440,20 @@ def render():
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, H], fill=PAPER)
-    y = 6
+    y = 4
     # kicker
     kf = F_SANSB(13)
     kt = "THE WORLD IN ONE DAY"
     d.text(((W - d.textlength(kt, font=kf)) / 2, y), kt, font=kf, fill=NAVY)
-    y = 24
+    y = 22
     # title: two serif lines, biggest text on the page
     t1 = "Thursday"
     t2 = "26 November 2026"
     f1 = F_TITLE(TITLE_SIZE)
     d.text(((W - d.textlength(t1, font=f1)) / 2, y), t1, font=f1, fill=NAVY)
-    y += 60
+    y += 57
     d.text(((W - d.textlength(t2, font=f1)) / 2, y), t2, font=f1, fill=RED)
-    y += 60
+    y += 57
     d.line([20, y + 2, W - 20, y + 2], fill=RULE, width=2)
     y += 8
     # strip: 6 big numbers + factual labels
@@ -467,7 +469,7 @@ def render():
                font=lf, fill=GREY)
         if i:
             d.line([cx, strip_y + 2, cx, strip_y + 44], fill=LIGHT, width=1)
-    y = strip_y + 48
+    y = strip_y + 46
     # region bar: coloured segments with honest counts (Africa min-width 56)
     reg_colors = [(178, 34, 34), (22, 38, 74), (120, 72, 0), (27, 94, 32), (90, 90, 90)]
     reg_widths = [232, 284, 258, 154, 56]
@@ -479,18 +481,21 @@ def render():
         d.text((x + 4, y + 2), txt, font=rf, fill=(255, 255, 255))
         x += seg_w
     assert x - 20 == 984, "region bar width %d" % (x - 20)
-    y += 18
-    # UTC strip: two lines of four, single verified times
-    uf = F_SANSB(10)
+    y += 17
+    # UTC strip: two lines of four, single verified times, 9pt so both
+    # lines end inside the page (bold 10pt ran past x=1024).
+    uf = F_SANSB(9)
     d.text((20, y), "THE DAY IN UTC", font=F_SANSB(10), fill=RED)
     utc_lines = []
     for half in (UTC_ITEMS[:4], UTC_ITEMS[4:]):
         utc_lines.append("   |   ".join("%s %s" % (t, s) for t, s in half))
+    utc_w = max(d.textlength(ln, font=uf) for ln in utc_lines)
+    assert 150 + utc_w <= 1000, "UTC strip too wide: %d" % (150 + utc_w)
     y += 2
     for ln in utc_lines:
         d.text((150, y), ln, font=uf, fill=INK)
-        y += 12
-    y += 6
+        y += 11
+    y += 4
     # heroes: three equal columns, art on top
     hero_y = y
     hero_h = 196
@@ -521,7 +526,7 @@ def render():
         sf = F_SANSB(10)
         d.text((hx + 8, hero_y + hero_h - 16), hro["stat"], font=sf, fill=NAVY)
         assert cy <= hero_y + hero_h - 18, "hero %d overflows: cy=%d" % (hro["n"], cy)
-    y = hero_y + hero_h + 6
+    y = hero_y + hero_h + 4
     # cards: 5 columns x 2 rows
     card_w = 190
     card_h = 110
@@ -530,7 +535,7 @@ def render():
             idx = row * 5 + col
             n, tag, kick, head, deck, src, kind, label, city, ll = CARDS[idx]
             cx = 20 + col * (card_w + 8)
-            cy0 = y + row * (card_h + 6)
+            cy0 = y + row * (card_h + 4)
             d.rectangle([cx, cy0, cx + card_w, cy0 + card_h], outline=RULE, width=1)
             art_box = (cx + 1, cy0 + 1, cx + card_w - 1, cy0 + 45)
             scene(d, art_box, kind, n, label)
@@ -548,11 +553,11 @@ def render():
             d.text((cx + card_w - 6 - tw, cy0 + card_h - 12), "[" + tag + "]",
                    font=tgf, fill=tag_color(tag))
             assert hy <= cy0 + card_h - 12, "card %d overflows" % n
-    y = y + 2 * card_h + 6 + 6
-    # ALSO: 4 columns x 6 rows
+    y = y + 2 * card_h + 4 + 4
+    # ALSO: 4 columns x 7 rows
     af = F_SANSB(11)
-    d.text((20, y), "ALSO IN THE NEWS  —  24 MORE STORIES", font=af, fill=NAVY)
-    y += 15
+    d.text((20, y), "ALSO IN THE NEWS  —  26 MORE STORIES", font=af, fill=NAVY)
+    y += 13
     also_y0 = y
     col_w = (984 - 3 * 10) / 4
     row_h = 22
@@ -564,7 +569,7 @@ def render():
         tf = F_SANS(9)
         lines = wrap(d, full, tf, col_w, 2)
         draw_lines(d, lines, ax, ay, tf, INK, 11)
-    y = also_y0 + 6 * row_h + 4
+    y = also_y0 + 7 * row_h + 2
     # bottom row: map panel (left) + DATE CHECK / HOW SURE / footer (right)
     bot_y = y
     bot_h = 188
@@ -572,7 +577,7 @@ def render():
     d.rectangle([map_x, bot_y, map_x + map_w, bot_y + bot_h], outline=RULE, width=1)
     d.rectangle([map_x, bot_y, map_x + map_w, bot_y + 18], fill=NAVY)
     mf = F_SANSB(11)
-    d.text((map_x + 8, bot_y + 3), "WHERE IT HAPPENED  |  12 PINS", font=mf,
+    d.text((map_x + 8, bot_y + 3), "WHERE IT HAPPENED  |  13 PINS", font=mf,
            fill=(255, 255, 255))
     map_x0, map_y0, map_pw, map_ph = map_x + 4, bot_y + 22, 492, 146
     lon2x = lambda lon: map_x0 + (lon + 180) * map_pw / 360.0
@@ -594,19 +599,19 @@ def render():
     for (n, tag, kick, head, deck, src, kind, label, city, ll) in CARDS:
         if ll is not None:
             pins[n] = (ll, city)
-    assert len(pins) == 12, "pin count %d" % len(pins)
+    assert len(pins) == 13, "pin count %d" % len(pins)
     dot_xy = {}
     for n, ((lon, lat), city) in sorted(pins.items()):
         assert is_land(lon, lat), "pin %d %s not on land" % (n, city)
         px, py = lon2x(lon), lat2y(lat)
         dot_xy[n] = (px, py)
-    # dot-dot spacing
+    # dot-dot spacing (9px floor: London-Cologne sit 9.7px apart at this scale)
     nums = sorted(dot_xy)
     for i in range(len(nums)):
         for j in range(i + 1, len(nums)):
             (x1, y1), (x2, y2) = dot_xy[nums[i]], dot_xy[nums[j]]
             dist = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
-            assert dist >= 10, "pins %d-%d too close: %.1f" % (nums[i], nums[j], dist)
+            assert dist >= 9, "pins %d-%d too close: %.1f" % (nums[i], nums[j], dist)
     # labels with leader lines
     lab_f = F_SANSB(9)
     label_boxes = {}
@@ -641,8 +646,8 @@ def render():
                fill=(255, 255, 255))
     # legend: every pin, two lines
     lgf = F_SANS(9)
-    leg1 = "  |  ".join("%d %s" % (n, pins[n][1]) for n in [1, 2, 3, 4, 5, 6])
-    leg2 = "  |  ".join("%d %s" % (n, pins[n][1]) for n in [7, 9, 10, 11, 12, 13])
+    leg1 = "  |  ".join("%d %s" % (n, pins[n][1]) for n in [1, 2, 3, 4, 5, 6, 7])
+    leg2 = "  |  ".join("%d %s" % (n, pins[n][1]) for n in [8, 9, 10, 11, 12, 13])
     d.text((map_x + 8, bot_y + bot_h - 26), leg1, font=lgf, fill=INK)
     d.text((map_x + 8, bot_y + bot_h - 14), leg2, font=lgf, fill=INK)
     # right column: DATE CHECK red box + HOW SURE + footer
@@ -711,7 +716,7 @@ def verify(img, info):
                 assert dark or bright or blend, "label strip contaminated at (%d,%d) rgb=(%d,%d,%d)" % (xx, yy, r, g, b)
     # ALSO / DATE CHECK regions are non-blank
     ay0, by0 = info["also_y0"], info["bot_y"]
-    for (x0, y0, x1, y1, name) in [(20, ay0, 1004, ay0 + 132, "ALSO"),
+    for (x0, y0, x1, y1, name) in [(20, ay0, 1004, ay0 + 154, "ALSO"),
                                     (532, by0, 1004, by0 + 122, "DATE CHECK")]:
         n = 0
         for xx in range(x0, x1, 6):

@@ -5,8 +5,8 @@
 [![Reward](https://make.fun/badge/akbare12/news-26-b223-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 A one-page newspaper front page summing up world news on Thursday
-26 November 2026: **37 stories** (3 heroes + 10 cards + 24 ALSO),
-a 6-number strip, a UTC timeline, a dotted world map with 12 numbered
+26 November 2026: **39 stories** (3 heroes + 10 cards + 26 ALSO),
+a 6-number strip, a UTC timeline, a dotted world map with 13 numbered
 pins, a DATE CHECK box of stories deliberately left out, and a HOW SURE
 legend. All text in English; every story sourced from a real outlet
 (Reuters, AP, AFP, ONS, KCNA, UKMTO, Fiji MFA, NPR, FT, Al Jazeera).
@@ -36,20 +36,22 @@ legend. All text in English; every story sourced from a real outlet
 ## Verification
 
 - `entry.png` sha256:
-  `3801500b4d6e5f3a94734f6facd3fd581243428c2a83ad473842b7d9654d972e`
-- Size: 202,281 bytes (< 1 MiB), 1024x1024 px.
+  `a7d4e026db90ba687a1ecabaef925cdecb8676305077e142de28b3ccfb59e9ec`
+- Size: 205,405 bytes (< 1 MiB), 1024x1024 px.
 - Deterministic render: two consecutive runs produce the same sha256.
-- 37 stories (3 heroes + 10 cards + 24 ALSO); 6-number strip
-  ($93.8 Brent / 76 jet drones downed / 103.71 dollar / 13 Bogor dead /
+- 39 stories (3 heroes + 10 cards + 26 ALSO); 6-number strip
+  ($93.8 Brent / 87 drones downed / 103.71 dollar / 13 Bogor dead /
   $330M Schaeffler / 2M barrels); 8 UTC timestamps, all single verified
   times (06:00 Kyiv, 07:45 Bangkok, 07:50 Norse, 09:30 ONS, 13:30 NBC
-  rerun, 14:00 Gukesh Game 3, 15:00 NYC wind, 16:00 Spain explainer).
+  rerun, 14:00 Gukesh Game 3, 15:00 NYC wind, 16:00 Spain vote explainer
+  — UTC strip asserted to end at or before x=1000).
 - DATE CHECK (7): Cartagena hostages freed — 25 Nov; Australia-Solomon
   pact — 25 Nov; UK energy bills rise 26% — 25 Nov; Huawei found
   guilty — 24 Nov; Nvidia shares -3.91% — Wed close, 25 Nov; Belgium
   general strike — 23 Nov; UNRWA funding row — not 26 Nov.
-- Map: 12 numbered pins, all on land, minimum pin spacing verified,
-  no dot inside any label box, legend lists every pin.
+- Map: 13 numbered pins, all on land, minimum pin spacing verified,
+  no dot inside any label box, legend lists every pin exactly once
+  (1–7 on line 1, 8–13 on line 2).
 - Stdlib-venv simulation (venv without Pillow, different cwd, empty
   output dir, read-only repo copy): exit 0, sha matches, output mode
   0644, readable by another user (`runuser -u nobody -- cat` OK).

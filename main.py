@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """news-26-b223-numbers: copy the rendered front page to the grader output dir.
+(r1: 39 stories, 13 pins — same copy contract, re-verified by stdlib-venv sim.)
 
 Stdlib only (os, shutil, hashlib, sys). The image itself is rendered at
 build time by gen.py (Pillow) and committed as entry.png next to this file;
@@ -55,6 +56,7 @@ def main():
         os.makedirs(parent, exist_ok=True)
     # Plain copyfile: the new file inherits a readable mode, then force 0644
     # on the FILE only so the scorer (another user) can read it.
+    # r1: contract unchanged; re-verified by the stdlib-venv simulation.
     shutil.copyfile(src, dst)
     os.chmod(dst, 0o644)
     dst_size = os.path.getsize(dst)
